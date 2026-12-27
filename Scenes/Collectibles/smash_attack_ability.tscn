@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://1wvogpo3vasb"]
+
+[ext_resource type="PackedScene" uid="uid://csi5ghhnrjuab" path="res://Scenes/Collectibles/collectible.tscn" id="1_3a7bq"]
+[ext_resource type="Texture2D" uid="uid://bswppv5gnxovb" path="res://Assets/PickupFrames/Abilities/SmashShard_Red_drop.png" id="2_3a7bq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mrx0n"]
+atlas = ExtResource("2_3a7bq")
+region = Rect2(128, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0x58t"]
+atlas = ExtResource("2_3a7bq")
+region = Rect2(160, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wnghj"]
+atlas = ExtResource("2_3a7bq")
+region = Rect2(192, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p74xf"]
+atlas = ExtResource("2_3a7bq")
+region = Rect2(224, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5kqsp"]
+atlas = ExtResource("2_3a7bq")
+region = Rect2(256, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pfdhr"]
+atlas = ExtResource("2_3a7bq")
+region = Rect2(288, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gvnd0"]
+atlas = ExtResource("2_3a7bq")
+region = Rect2(320, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_woh2y"]
+atlas = ExtResource("2_3a7bq")
+region = Rect2(352, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_035jg"]
+atlas = ExtResource("2_3a7bq")
+region = Rect2(384, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aoyn6"]
+atlas = ExtResource("2_3a7bq")
+region = Rect2(416, 0, 32, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_ju3rq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mrx0n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0x58t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wnghj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p74xf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5kqsp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pfdhr")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gvnd0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_woh2y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_035jg")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aoyn6")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_x6amj"]
+radius = 13.0
+
+[node name="smash_attack_ability" unique_id=1451732280 instance=ExtResource("1_3a7bq")]
+
+[node name="AnimatedSprite2D" parent="." index="0" unique_id=2106844861]
+sprite_frames = SubResource("SpriteFrames_ju3rq")
+animation = &"Idle"
+frame_progress = 0.16850369
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1516070914]
+position = Vector2(0, 6)
+shape = SubResource("CircleShape2D_x6amj")

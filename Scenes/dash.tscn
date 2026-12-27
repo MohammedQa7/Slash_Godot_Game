@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://dnlixmdogkms1"]
+
+[ext_resource type="Texture2D" uid="uid://cep6latgfnja6" path="res://Assets/Icons/Abilities Icons/PNG Files/rogue_skill_icon_9.png" id="1_mh6kn"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6strp"]
+radius = 11.045361
+
+[node name="Dash" type="Area2D" unique_id=1900675072]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1145972126]
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_mh6kn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=17928171]
+shape = SubResource("CircleShape2D_6strp")

@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://d2syvuhyhdhbo"]
+
+[ext_resource type="PackedScene" uid="uid://csi5ghhnrjuab" path="res://Scenes/Collectibles/collectible.tscn" id="1_dnhum"]
+[ext_resource type="Texture2D" uid="uid://cjga1hgr04t5h" path="res://Assets/PickupFrames/Abilities/DashHorn_drop.png" id="2_6am3n"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ae2k0"]
+atlas = ExtResource("2_6am3n")
+region = Rect2(160, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wbdva"]
+atlas = ExtResource("2_6am3n")
+region = Rect2(192, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_div4o"]
+atlas = ExtResource("2_6am3n")
+region = Rect2(224, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_i2a7c"]
+atlas = ExtResource("2_6am3n")
+region = Rect2(256, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dkixn"]
+atlas = ExtResource("2_6am3n")
+region = Rect2(288, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wsb78"]
+atlas = ExtResource("2_6am3n")
+region = Rect2(320, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kxh0d"]
+atlas = ExtResource("2_6am3n")
+region = Rect2(352, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0hlmm"]
+atlas = ExtResource("2_6am3n")
+region = Rect2(384, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xq6d5"]
+atlas = ExtResource("2_6am3n")
+region = Rect2(416, 0, 32, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_18ac6"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ae2k0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wbdva")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_div4o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_i2a7c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dkixn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wsb78")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kxh0d")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0hlmm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xq6d5")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_v1ck8"]
+radius = 12.0
+
+[node name="dash_ability" unique_id=1451732280 instance=ExtResource("1_dnhum")]
+
+[node name="AnimatedSprite2D" parent="." index="0" unique_id=2106844861]
+sprite_frames = SubResource("SpriteFrames_18ac6")
+animation = &"Idle"
+frame_progress = 0.6375134
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1516070914]
+position = Vector2(0, 6)
+shape = SubResource("CircleShape2D_v1ck8")

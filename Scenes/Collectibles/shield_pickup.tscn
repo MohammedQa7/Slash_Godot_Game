@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://bwaltyanmv4v6"]
+
+[ext_resource type="PackedScene" uid="uid://csi5ghhnrjuab" path="res://Scenes/Collectibles/collectible.tscn" id="1_7cftr"]
+[ext_resource type="Texture2D" uid="uid://bkgsvxve6isx7" path="res://Assets/PickupFrames/Shield_drop.png" id="2_0as8b"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_81ps5"]
+atlas = ExtResource("2_0as8b")
+region = Rect2(160, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bd2ak"]
+atlas = ExtResource("2_0as8b")
+region = Rect2(192, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mirkk"]
+atlas = ExtResource("2_0as8b")
+region = Rect2(224, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_0crlf"]
+atlas = ExtResource("2_0as8b")
+region = Rect2(256, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4e5e1"]
+atlas = ExtResource("2_0as8b")
+region = Rect2(288, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ww5ym"]
+atlas = ExtResource("2_0as8b")
+region = Rect2(320, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_aswsm"]
+atlas = ExtResource("2_0as8b")
+region = Rect2(352, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bq7g7"]
+atlas = ExtResource("2_0as8b")
+region = Rect2(384, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_88bkc"]
+atlas = ExtResource("2_0as8b")
+region = Rect2(416, 0, 32, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_joqdt"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_81ps5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bd2ak")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mirkk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_0crlf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4e5e1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ww5ym")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_aswsm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bq7g7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_88bkc")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_6strp"]
+radius = 13.0
+
+[node name="shield_pickup" unique_id=1451732280 instance=ExtResource("1_7cftr")]
+
+[node name="AnimatedSprite2D" parent="." index="0" unique_id=2106844861]
+sprite_frames = SubResource("SpriteFrames_joqdt")
+animation = &"Idle"
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1516070914]
+position = Vector2(0, 7)
+shape = SubResource("CircleShape2D_6strp")

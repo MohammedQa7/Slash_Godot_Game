@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://cyhcbwh2h6j2s"]
+
+[ext_resource type="Script" uid="uid://dcrovww0m1mgw" path="res://Scripts/weapon.gd" id="1_qv81b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_joqdt"]
+
+[node name="Weapon" type="Node2D" unique_id=730642832]
+script = ExtResource("1_qv81b")
+
+[node name="Hitbox" type="Area2D" parent="." unique_id=79704844]
+collision_mask = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hitbox" unique_id=797400126]
+shape = SubResource("RectangleShape2D_joqdt")
+debug_color = Color(0.6867766, 0.29252106, 1, 0.41960785)
+
+[connection signal="area_entered" from="Hitbox" to="." method="_on_hitbox_area_entered"]
+[connection signal="body_entered" from="Hitbox" to="." method="_on_hitbox_body_entered"]

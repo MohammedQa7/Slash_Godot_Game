@@ -1,0 +1,92 @@
+[gd_scene format=3 uid="uid://nf0q2i7afy0"]
+
+[ext_resource type="PackedScene" uid="uid://csi5ghhnrjuab" path="res://Scenes/Collectibles/collectible.tscn" id="1_gvws8"]
+[ext_resource type="Script" uid="uid://8gf4tbkj4f0x" path="res://Scripts/Collectibles/health_pickup.gd" id="2_18ac6"]
+[ext_resource type="Texture2D" uid="uid://cswxalne2hr8" path="res://Assets/PickupFrames/Health_drop.png" id="2_lj2jr"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_18ac6"]
+atlas = ExtResource("2_lj2jr")
+region = Rect2(160, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v1ck8"]
+atlas = ExtResource("2_lj2jr")
+region = Rect2(192, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7wbxn"]
+atlas = ExtResource("2_lj2jr")
+region = Rect2(224, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_imvwe"]
+atlas = ExtResource("2_lj2jr")
+region = Rect2(256, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vlsyx"]
+atlas = ExtResource("2_lj2jr")
+region = Rect2(288, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vd6w6"]
+atlas = ExtResource("2_lj2jr")
+region = Rect2(320, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_blltt"]
+atlas = ExtResource("2_lj2jr")
+region = Rect2(352, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mb3bw"]
+atlas = ExtResource("2_lj2jr")
+region = Rect2(384, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8vd8p"]
+atlas = ExtResource("2_lj2jr")
+region = Rect2(416, 0, 32, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gvws8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_18ac6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v1ck8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7wbxn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_imvwe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vlsyx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vd6w6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_blltt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mb3bw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8vd8p")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_grj36"]
+
+[node name="health_pickup" unique_id=1451732280 instance=ExtResource("1_gvws8")]
+script = ExtResource("2_18ac6")
+health_amount = 25
+
+[node name="AnimatedSprite2D" parent="." index="0" unique_id=2106844861]
+sprite_frames = SubResource("SpriteFrames_gvws8")
+animation = &"Idle"
+frame = 3
+frame_progress = 0.40599304
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1516070914]
+position = Vector2(0, 5)
+shape = SubResource("CircleShape2D_grj36")

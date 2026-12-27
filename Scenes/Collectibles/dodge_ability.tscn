@@ -1,0 +1,89 @@
+[gd_scene format=3 uid="uid://b4xylebl7o0dp"]
+
+[ext_resource type="PackedScene" uid="uid://csi5ghhnrjuab" path="res://Scenes/Collectibles/collectible.tscn" id="1_ej407"]
+[ext_resource type="Texture2D" uid="uid://ctkmg5tt7o576" path="res://Assets/PickupFrames/Abilities/TumbleCharm_drop.png" id="2_sd5ei"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_o8kcq"]
+atlas = ExtResource("2_sd5ei")
+region = Rect2(160, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jjpoe"]
+atlas = ExtResource("2_sd5ei")
+region = Rect2(192, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6bx0y"]
+atlas = ExtResource("2_sd5ei")
+region = Rect2(224, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tk10n"]
+atlas = ExtResource("2_sd5ei")
+region = Rect2(256, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5xv2s"]
+atlas = ExtResource("2_sd5ei")
+region = Rect2(288, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1qsoy"]
+atlas = ExtResource("2_sd5ei")
+region = Rect2(320, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_66led"]
+atlas = ExtResource("2_sd5ei")
+region = Rect2(352, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fjkic"]
+atlas = ExtResource("2_sd5ei")
+region = Rect2(384, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_goqr2"]
+atlas = ExtResource("2_sd5ei")
+region = Rect2(416, 0, 32, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_3a7bq"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_o8kcq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jjpoe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6bx0y")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tk10n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5xv2s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1qsoy")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_66led")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fjkic")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_goqr2")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mrx0n"]
+radius = 12.0
+
+[node name="dodge_ability" unique_id=1451732280 instance=ExtResource("1_ej407")]
+
+[node name="AnimatedSprite2D" parent="." index="0" unique_id=2106844861]
+sprite_frames = SubResource("SpriteFrames_3a7bq")
+animation = &"Idle"
+frame_progress = 0.45295188
+
+[node name="CollisionShape2D" parent="." index="1" unique_id=1516070914]
+position = Vector2(0, 3)
+shape = SubResource("CircleShape2D_mrx0n")

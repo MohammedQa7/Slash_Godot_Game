@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://csi5ghhnrjuab"]
+
+[ext_resource type="Script" uid="uid://chlmhblekgr4r" path="res://Scripts/Collectibles/collectible.gd" id="1_fwdfn"]
+
+[node name="Collectible" type="Area2D" unique_id=1451732280]
+script = ExtResource("1_fwdfn")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2106844861]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1516070914]
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
